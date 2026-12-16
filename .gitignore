@@ -1,0 +1,6 @@
+data/*
+!data/PUT_DATA_HERE.txt
+warehouse/
+*.dta
+*.db
+__pycache__/
