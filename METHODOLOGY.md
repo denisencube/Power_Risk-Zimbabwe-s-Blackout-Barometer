@@ -4,7 +4,7 @@
 
 World Bank Enterprise Surveys, Zimbabwe:
 
-- **2016 wave:** 600 firms
+- **2016 wave:** 600 firms (reference ID ZWE_2016_ES_v01_M)
 - **2025 wave:** 360 firms, interviewed between November 2025 and January 2026 (reference ID ZWE_2025_WBES_v01_M)
 
 Firm owners and top managers of formal, non-agricultural private firms with 5 or more employees were interviewed. The samples are designed to represent these firms across sectors, sizes and regions.
