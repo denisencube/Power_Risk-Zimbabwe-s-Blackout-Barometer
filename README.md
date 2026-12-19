@@ -113,4 +113,4 @@ power-risk-blackout-barometer/
 The World Bank, Enterprise Surveys, Zimbabwe 2016 and 2025. https://www.enterprisesurveys.org
 
 ---
-*Built by Denise, BCom (Hons) Actuarial Science, NUST.*
+*Built by Denise, BCom Actuarial Science, NUST.*
